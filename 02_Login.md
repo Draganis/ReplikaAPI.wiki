@@ -57,18 +57,25 @@ Headers:
 		"x-device-id": "{DEVICE_ID}",
 		"x-timestamp-hash": "{TIMESTAMP_HASH}",
 }
+```
 
 You will get a json object back with the following data:
+
+```
 {
   "auth_type":"password",
   "id_type": "email"
 }
+```
 
 ### Second API call: The actual login:
 
 URL: https://my.replika.com/api/mobile/1.5/auth/sign_in/actions/auth_by_password
+
 Method: POST
+
 Payload:
+```
 {
 	  "id_type": "email",
 	  "id_string": "{YOUREMAIL}",
@@ -76,7 +83,9 @@ Payload:
 	  "capabilities": [{CAPABILITIES}],
 	  "unity_bundle_version": "{UNITY_VERSION}"
 }
+```
 Headers: 
+```
 {
 		"accept": "application/json",
 		"Accept-Encoding": "gzip, deflate, br",
@@ -96,8 +105,9 @@ Headers:
 		"x-device-id": "{DEVICE_ID}",
 		"x-timestamp-hash": "{TIMESTAMP_HASH}",
 }
-
+```
 You get the following return value:
+```
 {
     "user_id": "61ceXXXXXX462000XXXXXX7",
     "auth_token": "OOyAkoXXXXXXRNCVnkjXXXXXXXXXq3SLk",
@@ -256,14 +266,18 @@ You get the following return value:
         "all_Legacy Experiment_Halloween: Control_6347exxxxxxxx0077203d5"
     ]
 }
+```
 
 Note your user_id and auth_token from the return values. You will need them in the following steps.
 
 ### Third API request: Getting your bots data
 
 URL: https://my.replika.com/api/mobile/1.5/personal_bot
+
 Method: GET
+
 Headers: 
+```
 {
 		"accept": "application/json",
 		"Accept-Encoding": "gzip, deflate, br",
