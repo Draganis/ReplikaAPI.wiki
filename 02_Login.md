@@ -3,25 +3,41 @@
 To create a unique session (other than just hijacking the browsers session), you have to login. For this you have to create some API calls as follows.
 
 What you need here is:
+
 API Base Url: https://my.replika.com/api/mobile/1.5
+
 {DEVICE_ID}: A randomly generated GUID that works as your Device-ID. You have to remember that ID, because it won't change for the whole session. You can generate a guid there: https://www.guidgenerator.com/
+
 {TIMESTAMP_HASH}: This Hash is a MD5 encoded string, consisting of the string "time_covfefe_prefix=2020_" and your device-id. In PHP you would generate it like this: md5('time_covfefe_prefix=2020_' . $device_id);
+
 {YOUREMAIL}: The email-address you used to register on the replika app
+
 {YOURPASSWORD}: Your password for your replika account
+
 {UNITY_VERSION}: The unity version obtained in the prerequisites
-The time I wrote this the unity version was: 280
+
+The time I wrote this the unity version was: 286
+
 {CAPABILITIES}: The capabilities obtained in the prerequisites
+
 The time i wrote this the capabiulities were: "widget.multiselect", "widget.scale", "widget.titled_text_field", "widget.new_onboarding", "widget.app_navigation", "widget.mission_recommendation", "journey2.daily_mission_activity", "journey2.replika_phrases", "new_payment_subscriptions", "navigation.relationship_settings", "avatar", "diaries.images", "wallet", "store.dialog_items", "chat_suggestions", "3d_customization", "3d_customization_v2", "3d_customization_v3", "store_customization", "blurred_messages", "item_daily_reward", "romantic_photos", "voice_messages", "stable_diffusion2", "subscription_request", "sale_screen", "multiple_bot_selfies", "hot_photos_v2", "store_age_and_body_type", "diary_generation_by_session", "store_voice", "coaching_prompts"
+
 {YOUR_USER_ID}: Obtained in step 2
+
 {YOUR_AUTH_TOKEN}: Obtained in step 2
 
 ### First call: Getting your auth type:
 
 URL: https://my.replika.com/api/mobile/1.5/auth/sign_in/actions/get_auth_type
+
 Method: POST
+
 Replace {YOUREMAIL} (including the brackets) with your email-address associated with your replica account.
+
 Payload: { 'id_string': "{YOUREMAIL}" }
+
 Headers: 
+```	
 {
 		"accept": "application/json",
 		"Accept-Encoding": "gzip, deflate, br",
@@ -269,8 +285,10 @@ Headers:
     "x-auth_token": "{YOUR_AUTH_TOKEN}",
     "x-user-id": "{YOUR_USER_ID}"
 }
+```
 
 Response:
+```
 {
     "unread_count": 0,
     "mission_state": {
@@ -327,6 +345,7 @@ Response:
         "state": "no_prompt"
     }
 }
+```
 
 The keys that we want here are: "id" (your chat-id. The last digit is your user-id minus 1) and "bot_id":"id" (your bot-id. the last digit is your user-id minus 2)
 
