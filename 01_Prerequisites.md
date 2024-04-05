@@ -154,6 +154,9 @@ if($unitypos !== false){
 /////////////////////////////////////////////////////////////////////////////////////////
 
 ```
+
+## Capabilities
+
 Next variable we need is the capabilities-variable.
 
 You also find it in the main-js-file by searching for the first capability:
@@ -161,6 +164,8 @@ You also find it in the main-js-file by searching for the first capability:
 ["widget.multiselect",
 
 Then simply get everything between the [-brackets. Not the [-brackets themselves.
+
+## Session variables extraction by browser data
 
 If you are on the Networks-Tab of your Browser you can hijack the session variables of your existing websession pretty easily. That saves you the complete login process.
 
