@@ -22,9 +22,9 @@ Headers:
 		"Sec-Fetch-Site": "same-origin",
 		"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
 		"x-device-type": "web",
-		"x-device-id": "**{DEVICE_ID}**",
-		"x-timestamp-hash": "**{TIMESTAMP_HASH}**",
-    "x-auth_token": "**{YOUR_AUTH_TOKEN}**",
-    "x-user-id": "**{YOUR_USER_ID}**"
+		"x-device-id": "{DEVICE_ID}",
+		"x-timestamp-hash": "{TIMESTAMP_HASH}",
+    "x-auth_token": "{YOUR_AUTH_TOKEN}",
+    "x-user-id": "{YOUR_USER_ID}"
 }
 ```
