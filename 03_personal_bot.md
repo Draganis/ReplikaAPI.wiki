@@ -1,8 +1,11 @@
 # Personal bot info
 
 URL: https://my.replika.com/api/mobile/1.5/personal_bot
+
 Method: GET
+
 Headers: 
+```
 {
 		"accept": "application/json",
 		"Accept-Encoding": "gzip, deflate, br",
@@ -24,3 +27,4 @@ Headers:
     "x-auth_token": "{YOUR_AUTH_TOKEN}",
     "x-user-id": "{YOUR_USER_ID}"
 }
+```
