@@ -2,7 +2,8 @@ This API call is special. For it needs a websocket connection
 URL: wss://ws.replika.ai/v17
 
 In PHP you can import the composer textalk\WebSocket Module 
-Make sure you begin your PHP file with:
+
+Make sure your PHP file looks like:
 ```
 <?php
 namespace WebSocket;
